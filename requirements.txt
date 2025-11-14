@@ -1,0 +1,15 @@
+Dependencies for the Streamlit CORD-19 Analysis App
+
+Data Manipulation
+
+pandas
+numpy
+
+Visualization
+
+matplotlib
+seaborn
+
+Web Application Framework
+
+streamlit
